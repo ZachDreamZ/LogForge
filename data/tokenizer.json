@@ -1,0 +1,42 @@
+{
+  "vocab_size": 2048,
+  "special": {
+    "PAD": 256,
+    "BOS": 257,
+    "SEP": 258,
+    "EOS": 259
+  },
+  "num_merges": 1788,
+  "sample_tokens": [
+    "en",
+    "*>",
+    "<*>",
+    "ent",
+    "er",
+    "on",
+    "ev",
+    "00",
+    "  ",
+    "or",
+    "om",
+    "10",
+    "in",
+    "pa",
+    "com",
+    " 1",
+    "ed",
+    "at",
+    "20",
+    "am",
+    " <*>",
+    ".1",
+    "el",
+    "comp",
+    "ec",
+    "ts",
+    "event",
+    "par",
+    "lev",
+    "param"
+  ]
+}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410">
+  <defs>
+    <linearGradient id="abg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="410" rx="16" fill="url(#abg)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="42" font-family="ui-sans-serif, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">LogForge 3-Tier Hybrid Inference &amp; Verification Pipeline</text>
+  <text x="36" y="64" font-family="ui-monospace, monospace" font-size="13" fill="#64748B">Raw Log Line → O(1) Cache → Switch-MoE Pointer-Generator → 9-Invariant Verifier → Strict RFC 8259 JSON</text>
+  <rect x="36" y="135" width="160" height="110" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+  <text x="116" y="172" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Raw Log Line</text>
+  <text x="116" y="196" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">UTF-8 / Syslog</text>
+  <text x="116" y="214" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">JSON / Logfmt</text>
+  <text x="116" y="232" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">App / Infra</text>
+  <rect x="246" y="96" width="215" height="92" rx="12" fill="#0F172A" stroke="#34D399" stroke-width="2"/>
+  <text x="353" y="124" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="14" font-weight="800" fill="#34D399">Tier-0: NC08b Cache</text>
+  <text x="353" y="146" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">1,091 Pruned Rules (0 train err)</text>
+  <text x="353" y="166" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">88.7% hit · p50 = 0.004 ms</text>
+  <rect x="246" y="214" width="215" height="148" rx="12" fill="#0F172A" stroke="#818CF8" stroke-width="2"/>
+  <text x="353" y="242" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="14" font-weight="800" fill="#818CF8">Tier-2: Switch-MoE Neural</text>
+  <text x="353" y="264" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">24.45M (4L/128d) or 54.92M (6L/192d)</text>
+  <text x="353" y="284" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">80 Experts · Top-1 Routing</text>
+  <text x="353" y="304" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">Pointer-Generator Copy Gate</text>
+  <text x="353" y="324" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">FSM Grammar-Constrained Decode</text>
+  <text x="353" y="344" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#38BDF8">INT8 AVX-512 / AVX2 / NEON</text>
+  <rect x="520" y="110" width="265" height="122" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
+  <text x="652" y="138" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="14" font-weight="800" fill="#F59E0B">9-Invariant Grounding Verifier</text>
+  <text x="652" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">Exact substring grounding (ts/comp/params)</text>
+  <text x="652" y="180" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">Balanced brackets · No multi-KV swallow</text>
+  <text x="652" y="200" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">No unparameterized 5+ digit leaks</text>
+  <text x="652" y="218" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#34D399">0 / 20,996 false violations on train</text>
+  <rect x="520" y="258" width="265" height="104" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="652" y="286" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="14" font-weight="800" fill="#38BDF8">T2_HYBRID + T3_UNIVERSAL</text>
+  <text x="652" y="308" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">Neural Header + Bijective Body Tokenizer</text>
+  <text x="652" y="328" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">Zero-Shot JSON / Logfmt / RFC5424 / CLF</text>
+  <text x="652" y="348" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">Conf capped ≤ 0.78 for strict safety</text>
+  <rect x="850" y="110" width="314" height="122" rx="12" fill="#0F172A" stroke="#34D399" stroke-width="2"/>
+  <text x="1007" y="138" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="14" font-weight="800" fill="#34D399">ACCEPT · Canonical RFC 8259 JSON</text>
+  <text x="1007" y="162" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#E2E8F0">{"ts","level","component","event","params"}</text>
+  <text x="1007" y="186" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">Optional --redact PII scrubbing</text>
+  <text x="1007" y="208" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#34D399">99.93%–99.98% precision (--strict)</text>
+  <rect x="850" y="258" width="314" height="104" rx="12" fill="#0F172A" stroke="#F43F5E" stroke-width="1.8"/>
+  <text x="1007" y="288" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="14" font-weight="800" fill="#FB7185">ABSTAIN / --dlq Quarantine</text>
+  <text x="1007" y="312" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">Zero-loss accounting (ACCEPT + DLQ == N)</text>
+  <text x="1007" y="334" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">0 / 2,000 false accepts on unseen HPC</text>
+  <path d="M 196 175 L 244 142" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <path d="M 196 205 L 244 268" fill="none" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 461 142 L 848 142" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <path d="M 461 280 L 518 190" fill="none" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 652 232 L 652 256" fill="none" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <path d="M 785 170 L 848 170" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <path d="M 785 310 L 848 310" fill="none" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrowAmber)"/>
+</svg>

@@ -1,0 +1,60 @@
+name: Release logjson-24m Universal
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            name: linux-x86_64
+            shell: bash
+          - os: ubuntu-24.04-arm
+            name: linux-arm64
+            shell: bash
+          - os: macos-14
+            name: macos-arm64
+            shell: bash
+          - os: macos-13
+            name: macos-x86_64
+            shell: bash
+          - os: windows-latest
+            name: windows-x86_64
+            shell: pwsh
+
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build & Test (Unix)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          sh build.sh
+          sh test.sh
+
+      - name: Build & Test (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          .\build.ps1
+          .\test.ps1
+
+      - name: Upload Binaries
+        uses: actions/upload-artifact@v4
+        with:
+          name: logjson24m-${{ matrix.name }}
+          path: |
+            bin/logjson_cli*
+            bin/infer*
+            bin/train*

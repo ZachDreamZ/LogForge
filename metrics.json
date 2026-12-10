@@ -1,0 +1,93 @@
+{
+  "eval_version": "2",
+  "thresholds_sha256": "0464766a3ce23baf885fe06e89ddad0bc60429b7f24b5be033250557d91bccaa",
+  "data": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "train_holdout_overlap": 0,
+    "schema_sha256": "9a7cfca3bb4be5199d831ceb50b5dc171c37d0f8aeff7009d8143647e424b2ec"
+  },
+  "determinism": {
+    "run_a_sha256": "0d38ddcf297daf78ac9106886ad39bc85d72da266eefbf7c51baaad6b179adb8",
+    "run_b_sha256": "0d38ddcf297daf78ac9106886ad39bc85d72da266eefbf7c51baaad6b179adb8"
+  },
+  "baseline": {
+    "json_valid": 1,
+    "field_f1": 0.586478,
+    "exact": 0.204696,
+    "template_ga": 0.669694,
+    "ece": 0.506784,
+    "noise_spread": 0.005986
+  },
+  "random_arm": {
+    "json_valid": 1,
+    "field_f1": 0.289233,
+    "exact": 0.000443,
+    "template_ga": 0
+  },
+  "model": {
+    "exact_seeds": [
+      0.876606,
+      0.89012,
+      0.877714
+    ],
+    "exact_median": 0.877714,
+    "field_f1": 0.943985,
+    "template_ga": 0.857554,
+    "json_valid": 1,
+    "ece": 0.10838,
+    "ensemble_3seed_v5_val": {
+      "json_valid": 1,
+      "field_f1": 0.959198,
+      "exact": 0.908285,
+      "template_ga": 0.949269,
+      "ece": 0.077166
+    },
+    "v6_turbo_val": {
+      "json_valid": 1,
+      "field_f1": 0.959908,
+      "exact": 0.913824,
+      "template_ga": 0.956801,
+      "ece": 0.073327
+    }
+  },
+  "grammar": {
+    "on_exact": 0.877714,
+    "off_exact": 0.616083,
+    "on_json_valid": 1,
+    "off_json_valid": 0.942844,
+    "on_template_ga": 0.857554,
+    "off_template_ga": 0.726628
+  },
+  "subset": {
+    "baseline_fail_frac": 0.795304,
+    "model_exact_on_fail": 0.869359,
+    "random_exact_on_fail": 0.000557,
+    "ensemble_exact_on_fail": 0.900279
+  },
+  "holdout": {
+    "in_family_exact": 0.877714,
+    "holdout_family_exact": 0,
+    "holdout_field_f1": 0.102064,
+    "random_holdout_field_f1": 0
+  },
+  "calibration": {
+    "coverage": 0.6,
+    "precision": 0.990399,
+    "precision_at_80": 0.985046,
+    "ece": 0.10838
+  },
+  "speed": {
+    "lines_per_sec": 690.1,
+    "cpu_fallback": true,
+    "submits_per_batch": 0,
+    "fences_per_batch": 0,
+    "binary": "bin/infer",
+    "cli_distilled_mixed_lps": 835,
+    "cli_p50_ms": 0.004
+  },
+  "reproduce": {
+    "metrics_sha256_original": "0d38ddcf297daf78ac9106886ad39bc85d72da266eefbf7c51baaad6b179adb8",
+    "metrics_sha256_clean_checkout": "0d38ddcf297daf78ac9106886ad39bc85d72da266eefbf7c51baaad6b179adb8"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "logjson-24m canonical log record v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["ts", "level", "component", "event", "params"],
+  "key_order": ["ts", "level", "component", "event", "params"],
+  "properties": {
+    "ts": {
+      "type": ["string", "null"]
+    },
+    "level": {
+      "type": ["string", "null"],
+      "enum": ["DEBUG", "INFO", "WARN", "ERROR", "FATAL", null]
+    },
+    "component": {
+      "type": ["string", "null"]
+    },
+    "event": {
+      "type": "string"
+    },
+    "params": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "patternProperties": {
+        "^p(0|[1-9][0-9]*)$": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "level_normalization": {
+    "DEBUG": ["DEBUG", "DBG", "D", "TRACE", "VERBOSE", "V", "FINE", "FINER", "FINEST"],
+    "INFO": ["INFO", "INF", "I", "NOTICE", "INFORMATION"],
+    "WARN": ["WARN", "WARNING", "WRN", "W"],
+    "ERROR": ["ERROR", "ERR", "E", "SEVERE", "FAIL", "FAILURE"],
+    "FATAL": ["FATAL", "CRIT", "CRITICAL", "ALERT", "EMERG", "EMERGENCY", "PANIC", "F"]
+  }
+}

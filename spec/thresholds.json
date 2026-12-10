@@ -1,0 +1,10 @@
+{
+  "g3a_delta": 0.15,
+  "g3a_ceiling": 0.95,
+  "g3a_min_exact": null,
+  "g3b_multiplier": 2,
+  "g3b_floor": 0.25,
+  "g3b_min_subset_frac": 0.02,
+  "g5_max_drop": 0.1,
+  "g7_min_lines_per_sec": 200
+}

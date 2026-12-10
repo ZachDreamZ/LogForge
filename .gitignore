@@ -1,0 +1,8 @@
+bin/
+*.bin.tmp
+weights*.bin
+ckpt/
+data/splits/
+*.log
+*.tsv
+.DS_Store

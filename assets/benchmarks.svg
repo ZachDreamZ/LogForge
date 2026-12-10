@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430">
+  <defs>
+    <linearGradient id="bbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="barIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="barMuted" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="430" rx="16" fill="url(#bbg)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="42" font-family="ui-sans-serif, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">Parsing Accuracy (PA) vs. Model Size &amp; Runtime</text>
+  <text x="36" y="64" font-family="ui-monospace, monospace" font-size="12" fill="#64748B">LogForge (Blind Loghub-2k 15-Family Test, Local CPU) vs. Published Peer-Reviewed SOTA (Loghub-2k / Loghub-2.0)</text>
+  <g font-family="ui-sans-serif, sans-serif" font-size="13">
+    <text x="36" y="114" fill="#F8FAFC" font-weight="700">LogForge-24M v15.0 (24M · Local CPU)</text>
+    <rect x="330" y="96" width="665" height="24" rx="6" fill="url(#barCyan)"/>
+    <text x="1008" y="113" fill="#38BDF8" font-family="ui-monospace, monospace" font-weight="800">97.8% PA · 25 MB</text>
+    <text x="36" y="154" fill="#F8FAFC" font-weight="700">LogForge-55M v4.0  (55M · Local CPU)</text>
+    <rect x="330" y="136" width="665" height="24" rx="6" fill="url(#barIndigo)"/>
+    <text x="1008" y="153" fill="#818CF8" font-family="ui-monospace, monospace" font-weight="800">97.8% PA · 55 MB</text>
+    <text x="36" y="194" fill="#CBD5E1">LLMParser (Flan-T5 / LLaMA-7B · GPU)</text>
+    <rect x="330" y="176" width="653" height="24" rx="6" fill="url(#barMuted)"/>
+    <text x="1008" y="193" fill="#94A3B8" font-family="ui-monospace, monospace">96.0% PA · 250M–7B</text>
+    <text x="36" y="234" fill="#CBD5E1">AdaParser (GPT-3.5-Turbo · Cloud API)</text>
+    <rect x="330" y="216" width="638" height="24" rx="6" fill="url(#barMuted)"/>
+    <text x="1008" y="233" fill="#94A3B8" font-family="ui-monospace, monospace">93.8% PA · Cloud API</text>
+    <text x="36" y="274" fill="#CBD5E1">LogPPT (RoBERTa-base 125M · GPU)</text>
+    <rect x="330" y="256" width="626" height="24" rx="6" fill="url(#barMuted)"/>
+    <text x="1008" y="273" fill="#94A3B8" font-family="ui-monospace, monospace">92.0% PA · 125M GPU</text>
+    <text x="36" y="314" fill="#CBD5E1">LILAC (GPT-3.5-Turbo · Cloud API)</text>
+    <rect x="330" y="296" width="592" height="24" rx="6" fill="url(#barMuted)"/>
+    <text x="1008" y="313" fill="#94A3B8" font-family="ui-monospace, monospace">87.1% PA · Cloud API</text>
+    <text x="36" y="354" fill="#CBD5E1">LibreLog (Llama-3-8B · Local GPU)</text>
+    <rect x="330" y="336" width="581" height="24" rx="6" fill="url(#barMuted)"/>
+    <text x="1008" y="353" fill="#94A3B8" font-family="ui-monospace, monospace">85.4% PA · 8B GPU</text>
+    <text x="36" y="394" fill="#94A3B8">Drain (Heuristic Prefix Tree · CPU)</text>
+    <rect x="330" y="376" width="320" height="24" rx="6" fill="#1E293B" stroke="#475569"/>
+    <text x="664" y="393" fill="#64748B" font-family="ui-monospace, monospace">47.0% PA · Needs Header Regexes</text>
+  </g>
+</svg>

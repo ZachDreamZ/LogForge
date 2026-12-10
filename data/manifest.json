@@ -1,0 +1,40 @@
+{
+  "schema_sha256": "9a7cfca3bb4be5199d831ceb50b5dc171c37d0f8aeff7009d8143647e424b2ec",
+  "families": [
+    "Android",
+    "Apache",
+    "BGL",
+    "HDFS",
+    "HPC",
+    "Hadoop",
+    "HealthApp",
+    "Linux",
+    "Mac",
+    "OpenSSH",
+    "OpenStack",
+    "Proxifier",
+    "Spark",
+    "Thunderbird",
+    "Windows",
+    "Zookeeper"
+  ],
+  "holdout_family": "HPC",
+  "counts": {
+    "total": 32000,
+    "train": 20996,
+    "val": 4514,
+    "test": 4490,
+    "holdout": 2000
+  },
+  "overlaps": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "train_holdout_overlap": 0
+  },
+  "split_sha256": {
+    "train": "3c0320b467a4a589793e2c67bcd256e283160fd63b55018f46185aee378e9441",
+    "val": "fb3ca28224ab5682404b35334dafd5b2be19f6d4fc2140da3e7761efb15f2679",
+    "test": "e7350b4ab5c9b5963f7fdef0a7288d11c019867aea272a582acfcb98ad593cda",
+    "holdout": "4c0abf5832d3df08ffdcedce8781cd7a726c602843c97094fddf85b010d85c94"
+  }
+}

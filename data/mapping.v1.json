@@ -1,0 +1,86 @@
+{
+  "version": "1",
+  "notes": "Deterministic LogHub structured CSV -> canonical logjson-24m target mapping. ts_cols are matched as a contiguous substring in the raw log line; level_col is normalized via schema.v1.json level_normalization (unrecognized -> null); component_col empty -> null; event comes from EventTemplate; params extracted left-to-right from Content against EventTemplate <*> slots.",
+  "families": {
+    "Android": {
+      "ts_cols": ["Date", "Time"],
+      "level_col": "Level",
+      "component_col": "Component"
+    },
+    "Apache": {
+      "ts_cols": ["Time"],
+      "level_col": "Level",
+      "component_col": null
+    },
+    "BGL": {
+      "ts_cols": ["Time"],
+      "level_col": "Level",
+      "component_col": "Component"
+    },
+    "HDFS": {
+      "ts_cols": ["Date", "Time"],
+      "level_col": "Level",
+      "component_col": "Component"
+    },
+    "HPC": {
+      "ts_cols": ["Time"],
+      "level_col": null,
+      "component_col": "Component"
+    },
+    "Hadoop": {
+      "ts_cols": ["Date", "Time"],
+      "level_col": "Level",
+      "component_col": "Component"
+    },
+    "HealthApp": {
+      "ts_cols": ["Time"],
+      "level_col": null,
+      "component_col": "Component"
+    },
+    "Linux": {
+      "ts_cols": ["Month", "Date", "Time"],
+      "level_col": null,
+      "component_col": "Component"
+    },
+    "Mac": {
+      "ts_cols": ["Month", "Date", "Time"],
+      "level_col": null,
+      "component_col": "Component"
+    },
+    "OpenSSH": {
+      "ts_cols": ["Date", "Day", "Time"],
+      "level_col": null,
+      "component_col": "Component"
+    },
+    "OpenStack": {
+      "ts_cols": ["Date", "Time"],
+      "level_col": "Level",
+      "component_col": "Component"
+    },
+    "Proxifier": {
+      "ts_cols": ["Time"],
+      "level_col": null,
+      "component_col": "Program"
+    },
+    "Spark": {
+      "ts_cols": ["Date", "Time"],
+      "level_col": "Level",
+      "component_col": "Component"
+    },
+    "Thunderbird": {
+      "ts_cols": ["Month", "Day", "Time"],
+      "level_col": null,
+      "component_col": "Component"
+    },
+    "Windows": {
+      "ts_cols": ["Date", "Time"],
+      "level_col": "Level",
+      "component_col": "Component"
+    },
+    "Zookeeper": {
+      "ts_cols": ["Date", "Time"],
+      "level_col": "Level",
+      "component_col": "Component"
+    }
+  }
+}
