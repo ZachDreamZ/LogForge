@@ -14,12 +14,16 @@
 
 <br/>
 
-**Hand-written, zero-Python, zero-GPU, zero-OpenMP C++17 Switch-MoE Pointer-Generator log parsing engine**
-that converts raw system, infrastructure, and application log lines into **strict RFC 8259 canonical JSON** at **644+ lines/sec on 2 CPU cores**.
-
-[Download Pre-Built Releases (v15.0 & 55M v4.0)](https://github.com/ZachDreamZ/LogForge/releases) · [Architecture](#architecture) · [Benchmarks](#benchmarks) · [Quick Start](#quick-start) · [Enterprise CLI](#enterprise-cli-reference)
+Parse raw logs into structured JSON with a standalone C++17 CLI. LogForge runs quantized Switch-MoE models on the CPU without Python or a GPU.
 
 </div>
+
+## First run
+
+[Quick start](#quick-start) · [Example](#example-usage) · [Benchmarks](#benchmarks)
+
+1. **Set up.** Download the [24M release archive](https://github.com/ZachDreamZ/LogForge/releases), extract it and open the `logforge24m` folder. Keep the weights, tokenizer and cache together.
+2. **Try it.** Run `sh test.sh` on Linux or `.\test.ps1` in PowerShell. Then pipe the [sample HDFS log](#example-usage) into the CLI with `--explain` to inspect the JSON record.
 
 ---
 
